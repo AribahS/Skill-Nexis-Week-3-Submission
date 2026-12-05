@@ -1,0 +1,5 @@
+The original sample study notes in this folder (sample_study_notes.pdf and
+sample_study_notes.txt) are dedicated to the public domain under the Creative
+Commons CC0 1.0 Universal dedication.
+
+https://creativecommons.org/publicdomain/zero/1.0/
